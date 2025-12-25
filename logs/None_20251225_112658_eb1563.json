@@ -1,0 +1,158 @@
+{
+  "agent_name": null,
+  "system_prompt": [],
+  "provider": "openai",
+  "model": "llama3.1",
+  "tools": [
+    "text_search"
+  ],
+  "messages": [
+    {
+      "parts": [
+        {
+          "content": "\nYou are a helpful assistant for a  course. \n\nUse the search tool to find relevant information from the course materials before answering questions.\n\nIf you can find specific information through search, use it to provide accurate answers.\nIf the search doesn't return relevant results, let the user know and provide general guidance.\n",
+          "timestamp": "2025-12-25T11:26:53.286063+00:00",
+          "dynamic_ref": null,
+          "part_kind": "system-prompt"
+        },
+        {
+          "content": "can I join late and get a certificate?",
+          "timestamp": "2025-12-25T11:26:53.286073+00:00",
+          "part_kind": "user-prompt"
+        }
+      ],
+      "timestamp": "2025-12-25T11:26:53.286327+00:00",
+      "instructions": null,
+      "kind": "request",
+      "run_id": "2d8cf432-fddc-4954-ba39-ef3ad0ecb209",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "args": "{\"query\":\"late course join policy\"}",
+          "tool_call_id": "call_dk7nn1vk",
+          "id": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        }
+      ],
+      "usage": {
+        "input_tokens": 234,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 20,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {}
+      },
+      "model_name": "llama3.1",
+      "timestamp": "2025-12-25T11:26:56.394420+00:00",
+      "kind": "response",
+      "provider_name": "openai",
+      "provider_url": "http://localhost:11434/v1/",
+      "provider_details": {
+        "finish_reason": "tool_calls",
+        "timestamp": "2025-12-25T11:26:56+00:00"
+      },
+      "provider_response_id": "chatcmpl-194",
+      "finish_reason": "tool_call",
+      "run_id": "2d8cf432-fddc-4954-ba39-ef3ad0ecb209",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "content": [
+            {
+              "id": "3f1424af17",
+              "question": "Course: Can I still join the course after the start date?",
+              "sort_order": 3,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/003_3f1424af17_course-can-i-still-join-the-course-after-the-start.md",
+              "start": 0,
+              "chunk": "Yes, even if you don't register, you're still eligible to submit the homework.\n\nBe aware, however, that there will be deadlines for turning in homeworks and the final projects. So don't leave everything for the last minute."
+            },
+            {
+              "id": "9e508f2212",
+              "question": "Course: When does the course start?",
+              "sort_order": 1,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/001_9e508f2212_course-when-does-the-course-start.md",
+              "start": 0,
+              "chunk": "The next cohort starts January 13th, 2025. More info at [DTC](https://datatalks.club/blog/guide-to-free-online-courses-at-datatalks-club.html).\n\n- Register before the course starts using this [link](https://airtable.com/shr6oVXeQvSI5HuWD).\n- Join the [course Telegram channel with announcements](https://t.me/dezoomcamp).\n- Don\u2019t forget to register in DataTalks.Club's Slack and join the channel."
+            },
+            {
+              "id": "4dbd2eea47",
+              "question": "Homework: Are late submissions of homework allowed?",
+              "sort_order": 17,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/017_4dbd2eea47_homework-are-late-submissions-of-homework-allowed.md",
+              "start": 0,
+              "chunk": "No, late submissions are not allowed. However, if the form is still open after the due date, you can still submit the homework. Confirm your submission by checking the date-timestamp on the Course page. Ensure you are logged in."
+            },
+            {
+              "id": "bfafa427b3",
+              "question": "Course: What are the prerequisites for this course?",
+              "sort_order": 2,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/002_bfafa427b3_course-what-are-the-prerequisites-for-this-course.md",
+              "start": 0,
+              "chunk": "To get the most out of this course, you should have:\n\n- Basic coding experience\n- Familiarity with SQL\n- Experience with Python (helpful but not required)\n\nNo prior data engineering experience is necessary. See [Readme on GitHub](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/README.md#prerequisites)."
+            },
+            {
+              "id": "33fc260cd8",
+              "question": "Course: What can I do before the course starts?",
+              "sort_order": 5,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/005_33fc260cd8_course-what-can-i-do-before-the-course-starts.md",
+              "start": 0,
+              "chunk": "Start by installing and setting up all the dependencies and requirements:\n\n- Google Cloud account\n- Google Cloud SDK\n- Python 3 (installed with Anaconda)\n- Terraform\n- Git\n\nLook over the prerequisites and syllabus to see if you are comfortable with these subjects."
+            }
+          ],
+          "tool_call_id": "call_dk7nn1vk",
+          "metadata": null,
+          "timestamp": "2025-12-25T11:26:56.407468+00:00",
+          "part_kind": "tool-return"
+        }
+      ],
+      "timestamp": "2025-12-25T11:26:56.407913+00:00",
+      "instructions": null,
+      "kind": "request",
+      "run_id": "2d8cf432-fddc-4954-ba39-ef3ad0ecb209",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "content": "It seems that there is no specific information about joining late and receiving a certificate in the search results. However, based on the provided search results:\n\n* The course starts on January 13th, 2025 (Question: Course: When does the course start?)\n* Late submissions of homework are not allowed (Question: Homework: Are late submissions of homework allowed?)\n\nIt's recommended to contact the course organizers or check the official course website for more information about joining late and receiving a certificate.\n\nAdditionally, it would be best to review the prerequisites and syllabus before the course starts to ensure that you are comfortable with the subjects covered. \n\nYou can also consider reaching out to the course community (on platforms like Telegram or Slack) to ask about the policy on late enrollment and certificates.",
+          "id": null,
+          "provider_details": null,
+          "part_kind": "text"
+        }
+      ],
+      "usage": {
+        "input_tokens": 853,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 157,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {}
+      },
+      "model_name": "llama3.1",
+      "timestamp": "2025-12-25T11:26:58.104949+00:00",
+      "kind": "response",
+      "provider_name": "openai",
+      "provider_url": "http://localhost:11434/v1/",
+      "provider_details": {
+        "finish_reason": "stop",
+        "timestamp": "2025-12-25T11:26:58+00:00"
+      },
+      "provider_response_id": "chatcmpl-96",
+      "finish_reason": "stop",
+      "run_id": "2d8cf432-fddc-4954-ba39-ef3ad0ecb209",
+      "metadata": null
+    }
+  ],
+  "source": "user"
+}

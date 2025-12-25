@@ -1,0 +1,179 @@
+{
+  "agent_name": null,
+  "system_prompt": [],
+  "provider": "openai",
+  "model": "llama3.1",
+  "tools": [
+    "text_search"
+  ],
+  "messages": [
+    {
+      "parts": [
+        {
+          "content": "\nYou are a helpful assistant for a  course. \n\nUse the search tool to find relevant information from the course materials before answering questions.\n\nIf you can find specific information through search, use it to provide accurate answers.\nIf the search doesn't return relevant results, let the user know and provide general guidance.\n",
+          "timestamp": "2025-12-25T12:24:51.920547+00:00",
+          "dynamic_ref": null,
+          "part_kind": "system-prompt"
+        },
+        {
+          "content": "can I join late and get a certificate?",
+          "timestamp": "2025-12-25T12:24:51.920555+00:00",
+          "part_kind": "user-prompt"
+        }
+      ],
+      "timestamp": "2025-12-25T12:24:51.920814+00:00",
+      "instructions": null,
+      "kind": "request",
+      "run_id": "bcaecf8d-1db2-49f7-97d3-d112383c44e1",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "args": "{\"query\":\"late join and certificate policy\"}",
+          "tool_call_id": "call_4u0otqm7",
+          "id": null,
+          "provider_details": null,
+          "part_kind": "tool-call"
+        }
+      ],
+      "usage": {
+        "input_tokens": 234,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 21,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {}
+      },
+      "model_name": "llama3.1",
+      "timestamp": "2025-12-25T12:24:52.634989+00:00",
+      "kind": "response",
+      "provider_name": "openai",
+      "provider_url": "http://localhost:11434/v1/",
+      "provider_details": {
+        "finish_reason": "tool_calls",
+        "timestamp": "2025-12-25T12:24:52+00:00"
+      },
+      "provider_response_id": "chatcmpl-682",
+      "finish_reason": "tool_call",
+      "run_id": "bcaecf8d-1db2-49f7-97d3-d112383c44e1",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "tool_name": "text_search",
+          "content": [
+            {
+              "id": "900f60fd25",
+              "question": "Certificate - Can I follow the course in a self-paced mode and get a certificate?",
+              "sort_order": 15,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/015_900f60fd25_certificate-can-i-follow-the-course-in-a-self-pace.md",
+              "start": 0,
+              "chunk": "No, you can only get a certificate if you finish the course with a \u201clive\u201d cohort. We don't award certificates for the self-paced mode. The reason is you need to peer-review capstone(s) after submitting a project. You can only peer-review projects at the time the course is running."
+            },
+            {
+              "id": "3774a79c13",
+              "question": "Certificate: Do I need to do the homeworks to get the certificate?",
+              "sort_order": 14,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/014_3774a79c13_certificate-do-i-need-to-do-the-homeworks-to-get-t.md",
+              "start": 0,
+              "chunk": "No, as long as you complete the peer-reviewed capstone projects on time, you can receive the certificate. You do not need to do the homeworks if you join late, for example."
+            },
+            {
+              "id": "6314bc3029",
+              "images": [
+                {
+                  "description": "image #1",
+                  "id": "image_1",
+                  "path": "images/data-engineering-zoomcamp/image_1813f02b.png"
+                }
+              ],
+              "question": "How do I get my certificate?",
+              "sort_order": 46,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/046_6314bc3029_how-do-i-get-my-certificate.md",
+              "start": 200,
+              "chunk": "ge).\n- Notifying when the grading is completed.\n\nYou will find it in your course profile (you need to be\nlogged it). \n\nFor 2025 the link to the course profile is this:\n\n`https://courses.datatalks.club/de-zoomcamp-2025/enrollment`\n\nFor other editions, change \"2025\" to your edition.\n\nAfter the second announcement, follow instructions in [certificates.md](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/certificates.md) on how to generate the Certificate document yourself."
+            },
+            {
+              "id": "6314bc3029",
+              "images": [
+                {
+                  "description": "image #1",
+                  "id": "image_1",
+                  "path": "images/data-engineering-zoomcamp/image_1813f02b.png"
+                }
+              ],
+              "question": "How do I get my certificate?",
+              "sort_order": 46,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/046_6314bc3029_how-do-i-get-my-certificate.md",
+              "start": 100,
+              "chunk": "is displayed correctly on the Certificate (see Editing course profile on the Course Management webpage).\n- Notifying when the grading is completed.\n\nYou will find it in your course profile (you need to be\nlogged it). \n\nFor 2025 the link to the course profile is this:\n\n`https://courses.datatalks.club/de-zoomcamp-2025/enrollment`\n\nFor other editions, change \"2025\" to your edition.\n\nAfter the second announcement, follow instructions in [certificates.md](https://github.com/DataTalksClub/data-enginee"
+            },
+            {
+              "id": "6314bc3029",
+              "images": [
+                {
+                  "description": "image #1",
+                  "id": "image_1",
+                  "path": "images/data-engineering-zoomcamp/image_1813f02b.png"
+                }
+              ],
+              "question": "How do I get my certificate?",
+              "sort_order": 46,
+              "filename": "faq-main/_questions/data-engineering-zoomcamp/general/046_6314bc3029_how-do-i-get-my-certificate.md",
+              "start": 0,
+              "chunk": "There'll be an announcement in Telegram and the course channel for:\n\n- Checking that your full name is displayed correctly on the Certificate (see Editing course profile on the Course Management webpage).\n- Notifying when the grading is completed.\n\nYou will find it in your course profile (you need to be\nlogged it). \n\nFor 2025 the link to the course profile is this:\n\n`https://courses.datatalks.club/de-zoomcamp-2025/enrollment`\n\nFor other editions, change \"2025\" to your edition.\n\nAfter the second "
+            }
+          ],
+          "tool_call_id": "call_4u0otqm7",
+          "metadata": null,
+          "timestamp": "2025-12-25T12:24:52.645471+00:00",
+          "part_kind": "tool-return"
+        }
+      ],
+      "timestamp": "2025-12-25T12:24:52.645879+00:00",
+      "instructions": null,
+      "kind": "request",
+      "run_id": "bcaecf8d-1db2-49f7-97d3-d112383c44e1",
+      "metadata": null
+    },
+    {
+      "parts": [
+        {
+          "content": "According to the course materials, you can join late and still get a certificate. However, you need to complete the peer-reviewed capstone projects on time, not the homeworks. The exact steps for getting the certificate are found in the FAQ under question \"Certificate: Do I need to do the homeworks to get the certificate?\"",
+          "id": null,
+          "provider_details": null,
+          "part_kind": "text"
+        }
+      ],
+      "usage": {
+        "input_tokens": 1071,
+        "cache_write_tokens": 0,
+        "cache_read_tokens": 0,
+        "output_tokens": 67,
+        "input_audio_tokens": 0,
+        "cache_audio_read_tokens": 0,
+        "output_audio_tokens": 0,
+        "details": {}
+      },
+      "model_name": "llama3.1",
+      "timestamp": "2025-12-25T12:24:53.630324+00:00",
+      "kind": "response",
+      "provider_name": "openai",
+      "provider_url": "http://localhost:11434/v1/",
+      "provider_details": {
+        "finish_reason": "stop",
+        "timestamp": "2025-12-25T12:24:53+00:00"
+      },
+      "provider_response_id": "chatcmpl-949",
+      "finish_reason": "stop",
+      "run_id": "bcaecf8d-1db2-49f7-97d3-d112383c44e1",
+      "metadata": null
+    }
+  ],
+  "source": "user"
+}
